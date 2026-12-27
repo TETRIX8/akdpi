@@ -1,3 +1,9 @@
+# ByeByeDPI для Android
+
+Здесь хранится Android-проект ByeByeDPI. Ниже оставил документацию и ссылки авторов.
+
+`#android` `#kotlin` `#сеть`
+
 <div align="center">
   <p>
     <img src="https://github.com/romanvht/ByeDPIAndroid/raw/master/.github/images/app.svg" alt="Логотип ByeDPI" width="200" />
